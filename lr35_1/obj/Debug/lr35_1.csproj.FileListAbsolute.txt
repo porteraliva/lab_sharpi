@@ -1,0 +1,15 @@
+D:\КОТЕЛОК\КП_и_ЯП\ЛР35\lr35_1\lr35_1\bin\Debug\lr35_1.exe.config
+D:\КОТЕЛОК\КП_и_ЯП\ЛР35\lr35_1\lr35_1\bin\Debug\lr35_1.exe
+D:\КОТЕЛОК\КП_и_ЯП\ЛР35\lr35_1\lr35_1\bin\Debug\lr35_1.pdb
+D:\КОТЕЛОК\КП_и_ЯП\ЛР35\lr35_1\lr35_1\obj\Debug\lr35_1.csproj.AssemblyReference.cache
+D:\КОТЕЛОК\КП_и_ЯП\ЛР35\lr35_1\lr35_1\obj\Debug\MainWindow.g.cs
+D:\КОТЕЛОК\КП_и_ЯП\ЛР35\lr35_1\lr35_1\obj\Debug\App.g.cs
+D:\КОТЕЛОК\КП_и_ЯП\ЛР35\lr35_1\lr35_1\obj\Debug\lr35_1_MarkupCompile.cache
+D:\КОТЕЛОК\КП_и_ЯП\ЛР35\lr35_1\lr35_1\obj\Debug\lr35_1_MarkupCompile.lref
+D:\КОТЕЛОК\КП_и_ЯП\ЛР35\lr35_1\lr35_1\obj\Debug\MainWindow.baml
+D:\КОТЕЛОК\КП_и_ЯП\ЛР35\lr35_1\lr35_1\obj\Debug\lr35_1.g.resources
+D:\КОТЕЛОК\КП_и_ЯП\ЛР35\lr35_1\lr35_1\obj\Debug\lr35_1.Properties.Resources.resources
+D:\КОТЕЛОК\КП_и_ЯП\ЛР35\lr35_1\lr35_1\obj\Debug\lr35_1.csproj.GenerateResource.cache
+D:\КОТЕЛОК\КП_и_ЯП\ЛР35\lr35_1\lr35_1\obj\Debug\lr35_1.csproj.CoreCompileInputs.cache
+D:\КОТЕЛОК\КП_и_ЯП\ЛР35\lr35_1\lr35_1\obj\Debug\lr35_1.exe
+D:\КОТЕЛОК\КП_и_ЯП\ЛР35\lr35_1\lr35_1\obj\Debug\lr35_1.pdb

@@ -1,0 +1,9 @@
+D:\КОТЕЛОК\КП_и_ЯП\ЛР32\lr32\lr32\bin\Debug\lr32.exe.config
+D:\КОТЕЛОК\КП_и_ЯП\ЛР32\lr32\lr32\bin\Debug\lr32.exe
+D:\КОТЕЛОК\КП_и_ЯП\ЛР32\lr32\lr32\bin\Debug\lr32.pdb
+D:\КОТЕЛОК\КП_и_ЯП\ЛР32\lr32\lr32\obj\Debug\lr32.csproj.AssemblyReference.cache
+D:\КОТЕЛОК\КП_и_ЯП\ЛР32\lr32\lr32\obj\Debug\lr32.Properties.Resources.resources
+D:\КОТЕЛОК\КП_и_ЯП\ЛР32\lr32\lr32\obj\Debug\lr32.csproj.GenerateResource.cache
+D:\КОТЕЛОК\КП_и_ЯП\ЛР32\lr32\lr32\obj\Debug\lr32.csproj.CoreCompileInputs.cache
+D:\КОТЕЛОК\КП_и_ЯП\ЛР32\lr32\lr32\obj\Debug\lr32.exe
+D:\КОТЕЛОК\КП_и_ЯП\ЛР32\lr32\lr32\obj\Debug\lr32.pdb

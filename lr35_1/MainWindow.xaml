@@ -1,0 +1,15 @@
+﻿<Window x:Class="lr35_1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:lr35_1"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="500" Width="800">
+    <Grid x:Name="form1" Margin="-52,-41,-39,-37">
+        <Button x:Name="button1" Content="btn1" Margin="382,95,383,361" FontFamily="Century Gothic" FontSize="14" FontWeight="Bold" Height="56" Click="Button_Click_1" Background="White"/>
+        <Button x:Name="button2" Content="btn2" Margin="382,200,383,256" Height="56" Click="Button_Click" FontWeight="Bold" FontFamily="Century Gothic" FontSize="14" Background="White"/>
+        <Button x:Name="button3" Content="btn3" Margin="382,306,383,150" Height="56" FontFamily="Century Gothic" FontSize="14" FontWeight="Bold" RenderTransformOrigin="0.498,0.358" Click="button3_Click" Background="White"/>
+
+    </Grid>
+</Window>
